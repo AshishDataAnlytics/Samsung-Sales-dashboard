@@ -20,7 +20,7 @@ Structured Samsung sales and regional 5G dataset covering multi-year sales figur
 
 * Top Product Models by Volume: Ranked column chart showing units sold across 15 Galaxy models (led by Galaxy Z Flip3 5G at 2,579K units and Galaxy A52 5G at 2,550K units).
 
-Interactive Filtering: Slicers for Region and Quarter allow dynamic cross-filtering across the entire dashboard.
+* Interactive Filtering: Slicers for Region and Quarter allow dynamic cross-filtering across the entire dashboard.
 
-*Screenshot / Demos
+* Screenshot / Demos
 Example of Deshboard (https://github.com/AshishDataAnlytics/Samsung-Sales-dashboard/blob/main/Interactive_Samsung_Sales_Dashboard.png)
